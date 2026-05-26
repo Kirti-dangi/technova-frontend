@@ -11,7 +11,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("http://127.0.0.1:8000/api/products/")
+      .get(https://technova-backend-u5um.onrender.com/api/products/)
       .then((response) => {
         setProducts(response.data);
       })
